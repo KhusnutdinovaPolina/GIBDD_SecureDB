@@ -1,0 +1,11 @@
+# Папки сборки CLion
+cmake-build-debug/
+cmake-build-release/
+
+# Системные файлы
+.DS_Store
+.vscode/
+.idea/
+
+# Файлы базы данных
+data/
